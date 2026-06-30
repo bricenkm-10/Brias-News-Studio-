@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TokBoost",
+  "description": "Maximize TikTok reach with optimized hashtags and data-driven posting times to help your videos go viral.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
